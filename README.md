@@ -1,6 +1,26 @@
 # DeltaHippo
 
-Code for **"Hippocampal Consolidation without Replay for Continual Learning of Fully Fine-tuned Networks"**.
+Code for **"Hippocampal consolidation without replay in fully fine-tuned networks"**
+(Keuntae Kim and Yong Suk Choi, Hanyang University).
+
+## Paper
+
+| File | Contents |
+|---|---|
+| [`paper/DeltaHippo.pdf`](paper/DeltaHippo.pdf) | Preprint: main text, Methods, Extended Data and Supplementary Information in one document |
+| [`paper/latex/`](paper/latex/) | LaTeX source and figures of the preprint (`pdflatex DeltaHippo.tex`, run twice) |
+
+The code used for the paper is tagged `v1.0` (commit 7b9b0a9).
+
+```bibtex
+@misc{kim2026deltahippo,
+  title        = {Hippocampal consolidation without replay in fully fine-tuned networks},
+  author       = {Kim, Keuntae and Choi, Yong Suk},
+  year         = {2026},
+  howpublished = {\url{https://github.com/kkt94/deltahippo}},
+  note         = {Preprint}
+}
+```
 
 DeltaHippo keeps every parameter of a network trainable across a sequence of classification tasks without replaying
 earlier data, without a teacher model and without any memory at inference time. A training-only "hippocampus" indexes
@@ -25,6 +45,7 @@ main_CL.py              continual-learning driver for text (decoder LLMs, encode
 models/                 learners: HippoLite (LLMs), HippoLiteEnc (encoders), SculptSVD, CODECL, Base
 utils/                  framework (data, prompts, backbones, evaluation, metrics) and the method modules
                         hippo_lite.py (LLMs), hippo_enc.py (encoders), hippo_vis.py (vision)
+paper/                  preprint (PDF) and its LaTeX source
 tools/                  vision runner (vision_hippo.py), its diagnostics (vision_diag.py), ImageNet-R cache builder
 configs/llm/            DeltaHippo, decoder LLMs (BENCH.yaml, BENCH_wide.yaml, BENCH_8b.yaml, tacred_order{1,2}.yaml)
 configs/encoder/        DeltaHippo, BERT / RoBERTa
