@@ -3,6 +3,8 @@
 Code for **"Hippocampal consolidation without replay in fully fine-tuned networks"**
 (Keuntae Kim and Yong Suk Choi, Hanyang University).
 
+**arXiv:** [2611.01952](https://arxiv.org/abs/2611.01952)
+
 ## Paper
 
 | File | Contents |
@@ -17,8 +19,9 @@ The code used for the paper is tagged `v1.0` (commit 7b9b0a9).
   title        = {Hippocampal consolidation without replay in fully fine-tuned networks},
   author       = {Kim, Keuntae and Choi, Yong Suk},
   year         = {2026},
-  howpublished = {\url{https://github.com/kkt94/deltahippo}},
-  note         = {Preprint}
+  eprint       = {2611.01952},
+  archivePrefix = {arXiv},
+  url          = {https://arxiv.org/abs/2611.01952}
 }
 ```
 
