@@ -7,9 +7,9 @@ Code for **"Hippocampal consolidation without replay in fully fine-tuned network
 
 ## Paper
 
-| File | Contents |
+| Link | Contents |
 |---|---|
-| [`paper/DeltaHippo.pdf`](paper/DeltaHippo.pdf) | Preprint: main text, Methods, Extended Data and Supplementary Information in one document |
+| [arXiv:2611.01952](https://arxiv.org/abs/2611.01952) | Preprint: main text, Methods, Extended Data and Supplementary Information in one document |
 | [`paper/latex/`](paper/latex/) | LaTeX source and figures of the preprint (`pdflatex DeltaHippo.tex`, run twice) |
 
 The code used for the paper is tagged `v1.0` (commit 7b9b0a9).
