@@ -48,7 +48,7 @@ main_CL.py              continual-learning driver for text (decoder LLMs, encode
 models/                 learners: HippoLite (LLMs), HippoLiteEnc (encoders), SculptSVD, CODECL, Base
 utils/                  framework (data, prompts, backbones, evaluation, metrics) and the method modules
                         hippo_lite.py (LLMs), hippo_enc.py (encoders), hippo_vis.py (vision)
-paper/                  preprint (PDF) and its LaTeX source
+paper/                  LaTeX source of the preprint (PDF on arXiv)
 tools/                  vision runner (vision_hippo.py), its diagnostics (vision_diag.py), ImageNet-R cache builder
 configs/llm/            DeltaHippo, decoder LLMs (BENCH.yaml, BENCH_wide.yaml, BENCH_8b.yaml, tacred_order{1,2}.yaml)
 configs/encoder/        DeltaHippo, BERT / RoBERTa
